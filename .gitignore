@@ -1,0 +1,14 @@
+.DS_Store
+
+node_modules
+dist
+.vite
+.env
+.env.*
+
+__pycache__/
+*.pyc
+.venv/
+
+data/
+*.log
